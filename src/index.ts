@@ -1,0 +1,15 @@
+export { MapLegend } from "./components/MapLegend.js";
+export { RegionMap } from "./components/RegionMap.js";
+export { ShapeMap } from "./components/ShapeMap.js";
+export { WorldMap } from "./components/WorldMap.js";
+export { useShapes } from "./hooks/useShapes.js";
+export { hasRegions, loadRegions, loadWorld } from "./lib/load.js";
+export { matchNames } from "./lib/match.js";
+export { DEFAULT_COLORS, stepOf } from "./lib/scale.js";
+export type { MapLegendProps } from "./components/MapLegend.js";
+export type { RegionMapProps } from "./components/RegionMap.js";
+export type { MapStyle, ShapeMapProps } from "./components/ShapeMap.js";
+export type { WorldMapProps } from "./components/WorldMap.js";
+export type { ShapesState } from "./hooks/useShapes.js";
+export type { Matched, NamedValue } from "./lib/match.js";
+export type { Borders, Shape, ShapeSet, Values } from "./types.js";

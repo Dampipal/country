@@ -1,0 +1,2 @@
+// Built by scripts/build-data.mjs from Natural Earth (public domain). Do not edit by hand.
+export default {"width":1000,"height":409,"shapes":[{"id":"SC-X02~","name":"Coralline Seychelles","d":"M900 105l-148-62 6 41 10 36 18 29 31 20 0 23-34-8-31-15-21 23-19-23-41 28-79 35-84 27-53-3-97 55-143 9-135-40-72-88 84 209 202-10 251-77 228 6 57-31 106-80 40-17 16-13-28-30zM245 86l36-12 71 10 39-21 52 27 98 13 96-11 51-49-105-6-122-21-119-8-106 39-9-1-6 2 1 15 16 1 3 4-2 8z","at":[500,222],"aka":["Outer Islands","Zil Elwannyen Sesel"]}]};

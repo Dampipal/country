@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: light-dark(#fff, #161616); --country-empty: light-dark(#f0eeeb, #322f2e); --country-border: light-dark(#fff, #161616); }
+main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+.map { height: 520px; margin: 24px 0; }
+button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }

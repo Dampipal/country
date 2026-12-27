@@ -1,0 +1,2 @@
+// Built by scripts/build-data.mjs from Natural Earth (public domain). Do not edit by hand.
+export default {"width":1000,"height":1112,"shapes":[{"id":"MV-26","name":"Kaafu Atoll","d":"M663 1029l-21 11-22 9 2 16 15 15 28 24zM35 920l-27 20 18-5z","at":[643,1067],"aka":["Kaafu","Malé Atholhu"]},{"id":"MDV-5234","name":"Malé","d":"M943 8l-95 88-52 170-42 122-62 35-587-27-7 39 334 118 75 32 177 15 115-67 85-88 82-212 19-117 7-62z","at":[545,304],"aka":["Male City"]}]};

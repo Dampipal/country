@@ -1,0 +1,2 @@
+// Built by scripts/build-data.mjs from Natural Earth (public domain). Do not edit by hand.
+export default {"width":1000,"height":484,"shapes":[{"id":"AS-X05~","name":"Western District","d":"M525 247l-32-9-48 7-3-52-25-44-61 11-129-3-60 12-159 95 31 28 99 51 152 104 26 29 100-82z","at":[267,313],"aka":["Western"]},{"id":"AS-X01~","name":"Eastern District","d":"M525 247l33-46 91-67 63-18 217-11 58-26 5-47-34-23-55 47-108-40-154-8-138 31-86 110 25 44 3 52 48-7z","at":[705,128],"aka":["Eastern"]}]};
